@@ -1,0 +1,8 @@
+# .sdkmanrc - SDKMAN! (https://sdkman.io/usage#env)
+#
+#   sdk env           aplica este JDK na sessao atual
+#   sdk env install   instala o JDK desta versao, se ainda nao tiver
+#   sdk config sdkman_auto_env true   -> troca o JDK automaticamente ao entrar
+#
+# Java 28 - mesmo JDK do container (openjdk:28-ea).
+java=28.0.0.0+ea.26-open

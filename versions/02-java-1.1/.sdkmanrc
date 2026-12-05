@@ -1,0 +1,12 @@
+# .sdkmanrc - SDKMAN! (https://sdkman.io/usage#env)
+#
+#   sdk env           aplica este JDK na sessao atual
+#   sdk env install   instala o JDK desta versao, se ainda nao tiver
+#   sdk config sdkman_auto_env true   -> troca o JDK automaticamente ao entrar
+#
+# ATENCAO: o SDKMAN NAO distribui o JDK 1.0-1.4 (o mais antigo que existe
+# e o JDK 6). O container desta versao tambem usa o JDK 6, e o
+# scripts/run.sh compila com '-source 1.4 -target 1.4' - entao os dois
+# caminhos ficam coerentes.
+# Java 1.1 - mesmo JDK do container (azul/zulu-openjdk:6).
+java=6.0.119.0-zulu

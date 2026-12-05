@@ -1,0 +1,10 @@
+# .sdkmanrc - SDKMAN! (https://sdkman.io/usage#env)
+#
+#   sdk env           aplica este JDK na sessao atual
+#   sdk env install   instala o JDK desta versao, se ainda nao tiver
+#   sdk config sdkman_auto_env true   -> troca o JDK automaticamente ao entrar
+#
+# O SDKMAN nao mantem Temurin para releases nao-LTS: este identificador e
+# Zulu - a MESMA versao de JDK, outro fornecedor (o Dockerfile usa eclipse-temurin:24-jdk).
+# Java 24 - mesmo JDK do container (eclipse-temurin:24-jdk).
+java=24.0.2-zulu

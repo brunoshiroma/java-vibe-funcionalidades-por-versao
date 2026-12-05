@@ -1,0 +1,26 @@
+{
+  // Java 25 (LTS) - 16/09/2025 - ambiente de desenvolvimento reproduzivel.
+  // Abra esta pasta no VS Code e escolha "Reopen in Container",
+  // ou rode: devcontainer up --workspace-folder .
+  "name": "Java 25 (LTS) - 16/09/2025",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "context": ".."
+  },
+  "workspaceFolder": "/workspace",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "redhat.java"
+      ],
+      "settings": {
+        "java.configuration.updateBuildConfiguration": "automatic",
+        "java.compile.nullAnalysis.mode": "automatic",
+        "files.eol": "\n"
+      }
+    }
+  },
+  "postCreateCommand": "sh scripts/run.sh build",
+  "overrideCommand": false
+}

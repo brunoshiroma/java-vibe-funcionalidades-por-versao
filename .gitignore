@@ -1,0 +1,21 @@
+# artefatos de compilacao
+out/
+*.class
+*.jfr
+
+# logs das ferramentas do monorepo
+build-all.log
+run-all.txt
+
+# IDEs
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+.settings/
+.classpath
+.project
+
+# SO
+.DS_Store
+Thumbs.db
