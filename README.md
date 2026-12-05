@@ -180,5 +180,5 @@ A convencao e `versions/<NN>-java-<VERSAO>`, com `NN` de dois digitos para o
 
 ## Licenca
 
-MIT - veja [LICENSE](LICENSE). "Java" e uma marca da Oracle; este repositorio nao
+GNU Affero General Public License v3.0 (AGPL-3.0) - veja [LICENSE](LICENSE). "Java" e uma marca da Oracle; este repositorio nao
 tem vinculo com a Oracle, com a Azul ou com o projeto Adoptium.
